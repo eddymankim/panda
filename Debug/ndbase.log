@@ -1,0 +1,96 @@
+﻿Build started 8/25/2014 1:15:13 AM.
+     1>Project "C:\Users\Man\Desktop\panda\ndbase.vcxproj" on node 2 (build target(s)).
+     1>InitializeBuildStatus:
+         Touching "Debug\ndbase.unsuccessfulbuild".
+       ClCompile:
+         All outputs are up-to-date.
+         C:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\bin\CL.exe /c /ZI /nologo /W3 /WX- /Od /Oy- /D WIN32 /D _DEBUG /D _WINDOWS /D _UNICODE /D UNICODE /Gm /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Yu"StdAfx.h" /Fp"Debug\ndbase.pch" /Fo"Debug\\" /Fd"Debug\vc100.pdb" /Gd /TP /analyze- /errorReport:prompt ND_theviewport.cpp
+         ND_theviewport.cpp
+     1>c:\users\man\desktop\panda\c_voxel.h(420): warning C4018: '<' : signed/unsigned mismatch
+     1>c:\users\man\desktop\panda\c_voxel.h(431): warning C4018: '<' : signed/unsigned mismatch
+     1>c:\users\man\desktop\panda\c_voxel.h(432): warning C4244: 'initializing' : conversion from 'double' to 'int', possible loss of data
+     1>c:\users\man\desktop\panda\c_voxel.h(433): warning C4244: 'initializing' : conversion from 'double' to 'int', possible loss of data
+     1>c:\users\man\desktop\panda\c_voxel.h(447): warning C4018: '<' : signed/unsigned mismatch
+     1>c:\users\man\desktop\panda\c_voxel.h(411): warning C4101: 'j' : unreferenced local variable
+     1>c:\users\man\desktop\panda\c_voxel.h(455): warning C4018: '<' : signed/unsigned mismatch
+     1>c:\users\man\desktop\panda\c_voxel.h(553): warning C4018: '<' : signed/unsigned mismatch
+     1>c:\users\man\desktop\panda\c_voxel.h(563): warning C4018: '<' : signed/unsigned mismatch
+     1>c:\users\man\desktop\panda\c_voxel.h(612): warning C4018: '<' : signed/unsigned mismatch
+     1>c:\users\man\desktop\panda\c_voxel.h(627): warning C4018: '<' : signed/unsigned mismatch
+     1>c:\users\man\desktop\panda\c_voxel.h(768): warning C4018: '<' : signed/unsigned mismatch
+     1>c:\users\man\desktop\panda\c_voxel.h(781): warning C4018: '<' : signed/unsigned mismatch
+     1>c:\users\man\desktop\panda\c_voxel.h(815): warning C4018: '<' : signed/unsigned mismatch
+     1>c:\users\man\desktop\panda\c_voxel.h(833): warning C4018: '<' : signed/unsigned mismatch
+     1>c:\users\man\desktop\panda\c_voxel.h(835): warning C4244: 'argument' : conversion from 'double' to 'GLfloat', possible loss of data
+     1>c:\users\man\desktop\panda\nd_mesh.h(110): warning C4018: '<' : signed/unsigned mismatch
+     1>c:\users\man\desktop\panda\nd_mesh.h(135): warning C4018: '<' : signed/unsigned mismatch
+     1>c:\users\man\desktop\panda\nd_mesh.h(162): warning C4018: '<' : signed/unsigned mismatch
+     1>c:\users\man\desktop\panda\nd_theviewport.cpp(270): warning C4018: '<' : signed/unsigned mismatch
+     1>c:\users\man\desktop\panda\nd_theviewport.cpp(271): warning C4996: '_snprintf': This function or variable may be unsafe. Consider using _snprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdio.h(363) : see declaration of '_snprintf'
+     1>c:\users\man\desktop\panda\nd_theviewport.cpp(358): warning C4018: '<' : signed/unsigned mismatch
+     1>c:\users\man\desktop\panda\nd_theviewport.cpp(366): warning C4018: '<' : signed/unsigned mismatch
+     1>c:\users\man\desktop\panda\nd_theviewport.cpp(367): warning C4018: '<' : signed/unsigned mismatch
+     1>c:\users\man\desktop\panda\nd_theviewport.cpp(372): warning C4018: '<' : signed/unsigned mismatch
+     1>c:\users\man\desktop\panda\nd_theviewport.cpp(364): warning C4101: 'dd' : unreferenced local variable
+     1>c:\users\man\desktop\panda\nd_theviewport.cpp(501): warning C4996: '_snprintf': This function or variable may be unsafe. Consider using _snprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdio.h(363) : see declaration of '_snprintf'
+     1>c:\users\man\desktop\panda\nd_theviewport.cpp(507): warning C4996: '_snprintf': This function or variable may be unsafe. Consider using _snprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdio.h(363) : see declaration of '_snprintf'
+     1>c:\users\man\desktop\panda\nd_theviewport.cpp(516): warning C4996: '_snprintf': This function or variable may be unsafe. Consider using _snprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdio.h(363) : see declaration of '_snprintf'
+     1>c:\users\man\desktop\panda\nd_theviewport.cpp(520): warning C4996: '_snprintf': This function or variable may be unsafe. Consider using _snprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdio.h(363) : see declaration of '_snprintf'
+     1>c:\users\man\desktop\panda\nd_theviewport.cpp(525): warning C4996: '_snprintf': This function or variable may be unsafe. Consider using _snprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdio.h(363) : see declaration of '_snprintf'
+     1>c:\users\man\desktop\panda\nd_theviewport.cpp(529): warning C4996: '_snprintf': This function or variable may be unsafe. Consider using _snprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdio.h(363) : see declaration of '_snprintf'
+     1>c:\users\man\desktop\panda\nd_theviewport.cpp(533): warning C4996: '_snprintf': This function or variable may be unsafe. Consider using _snprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdio.h(363) : see declaration of '_snprintf'
+     1>c:\users\man\desktop\panda\nd_theviewport.cpp(537): warning C4996: '_snprintf': This function or variable may be unsafe. Consider using _snprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdio.h(363) : see declaration of '_snprintf'
+     1>c:\users\man\desktop\panda\nd_theviewport.cpp(541): warning C4996: '_snprintf': This function or variable may be unsafe. Consider using _snprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdio.h(363) : see declaration of '_snprintf'
+     1>c:\users\man\desktop\panda\nd_theviewport.cpp(546): warning C4996: '_snprintf': This function or variable may be unsafe. Consider using _snprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 c:\program files (x86)\microsoft visual studio 10.0\vc\include\stdio.h(363) : see declaration of '_snprintf'
+     1>c:\users\man\desktop\panda\nd_theviewport.cpp(573): warning C4244: 'argument' : conversion from 'double' to 'int', possible loss of data
+     1>c:\users\man\desktop\panda\nd_theviewport.cpp(573): warning C4244: 'argument' : conversion from 'double' to 'int', possible loss of data
+     1>c:\users\man\desktop\panda\nd_theviewport.cpp(608): warning C4244: 'argument' : conversion from 'double' to 'int', possible loss of data
+     1>c:\users\man\desktop\panda\nd_theviewport.cpp(608): warning C4244: 'argument' : conversion from 'double' to 'int', possible loss of data
+     1>c:\users\man\desktop\panda\nd_theviewport.cpp(647): warning C4244: 'argument' : conversion from 'double' to 'int', possible loss of data
+     1>c:\users\man\desktop\panda\nd_theviewport.cpp(647): warning C4244: 'argument' : conversion from 'double' to 'int', possible loss of data
+         All outputs are up-to-date.
+       ResourceCompile:
+         All outputs are up-to-date.
+       ManifestResourceCompile:
+         All outputs are up-to-date.
+       Link:
+         C:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\bin\link.exe /ERRORREPORT:PROMPT /OUT:"C:\Users\Man\Desktop\panda\Debug\ndbase.exe" /INCREMENTAL /NOLOGO opengl32.lib glu32.lib gdiplus.lib ws2_32.lib winmm.lib kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /ManifestFile:"Debug\ndbase.exe.intermediate.manifest" /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /DEBUG /PDB:"C:\Users\Man\Desktop\panda\Debug\ndbase.pdb" /SUBSYSTEM:WINDOWS /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:\Users\Man\Desktop\panda\Debug\ndbase.lib" /MACHINE:X86 Debug\ndbase.res
+         Debug\ndbase.exe.embed.manifest.res
+         Debug\C_large_grid.obj
+         Debug\C_polyline.obj
+         Debug\C_sphere.obj
+         Debug\C_voxel.obj
+         Debug\ndbase.obj
+         Debug\nd_control.obj
+         Debug\nd_mesh.obj
+         Debug\nd_particle.obj
+         Debug\ND_theviewport.obj
+         Debug\ND_vector.obj
+         Debug\ND_viewportGL.obj
+         Debug\NetworkingUtils.obj
+         Debug\UdpSocket.obj
+         Debug\OscOutboundPacketStream.obj
+         Debug\OscPrintReceivedElements.obj
+         Debug\OscReceivedElements.obj
+         Debug\OscTypes.obj
+         Debug\stdafx.obj
+         Debug\TuioClient.obj
+         Debug\TuioServer.obj
+         Debug\TuioTime.obj
+     1>LINK : fatal error LNK1123: failure during conversion to COFF: file invalid or corrupt
+     1>Done Building Project "C:\Users\Man\Desktop\panda\ndbase.vcxproj" (build target(s)) -- FAILED.
+
+Build FAILED.
+
+Time Elapsed 00:00:01.73
